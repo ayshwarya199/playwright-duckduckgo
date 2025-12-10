@@ -7,14 +7,15 @@ export default defineConfig({
   timeout: 60000,               // 60 seconds per test
   retries: 1,                   // Retry failed tests once
 
+
 use: {
     headless: false,
     viewport: { width: 1280, height: 720 },
     screenshot: 'only-on-failure',
     video: 'on',  // or 'on' for always
     ignoreHTTPSErrors: true,
-    launchOptions: { slowMo: 500 }
-  },
+    launchOptions: { slowMo: 2000},
+},
   
   reporter: [
     ['list'],                             // Show test progress in terminal
